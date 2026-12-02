@@ -15,7 +15,7 @@ jobs:
 
         steps:
             - name: Cloning repo
-              uses: actions/checkout@v4
+              uses: actions/checkout@v7
 
             - name: Authenticate with crates.io
               id: auth

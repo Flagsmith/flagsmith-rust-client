@@ -5,6 +5,9 @@ on:
         tags:
             - '*'
 
+permissions:
+    contents: read  # Check out the repository; crates.io publishing uses CRATES_TOKEN
+
 jobs:
     package:
         runs-on: ubuntu-latest

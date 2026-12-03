@@ -6,6 +6,9 @@ on:
   pull_request:
     branches: [ main ]
 
+permissions:
+  contents: read  # Check out the repository
+
 env:
   CARGO_TERM_COLOR: always
 

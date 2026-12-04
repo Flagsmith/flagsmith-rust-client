@@ -3,22 +3,29 @@ name: Publish Cargo Package
 on:
     push:
         tags:
-            - '*'
+            - 'v*'
 
 permissions:
-    contents: read  # Check out the repository; crates.io publishing uses CRATES_TOKEN
+    contents: read # For actions/checkout
 
 jobs:
     package:
         runs-on: ubuntu-latest
         name: Publish Cargo Package
+        environment: crates-io
+        permissions:
+            id-token: write # For crates.io trusted publishing
+            contents: read # For actions/checkout
 
         steps:
             - name: Cloning repo
-              uses: actions/checkout@v2
-              with:
-                  fetch-depth: 0
+              uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-            - uses: actions/checkout@v2
+            - name: Authenticate with crates.io
+              id: auth
+              uses: rust-lang/crates-io-auth-action@3268eb413133e2960fa4ae0e963ca76380c54cd9 # v1.0.6
+
             - name: Publish
-              run: cargo publish --token  ${{ secrets.CRATES_TOKEN }}
+              run: cargo publish
+              env:
+                  CARGO_REGISTRY_TOKEN: ${{ steps.auth.outputs.token }}

@@ -1,5 +1,24 @@
 # Changelog
 
+## [3.5.1](https://github.com/Flagsmith/flagsmith-rust-client/compare/v3.5.0...v3.5.1) (2026-12-04)
+
+
+### CI
+
+* Add explicit GITHUB_TOKEN permissions to workflows ([#95](https://github.com/Flagsmith/flagsmith-rust-client/issues/95)) ([4f11a4b](https://github.com/Flagsmith/flagsmith-rust-client/commit/4f11a4bf6abedf5b1508137333da4a9bb5ecfb09))
+* **Releasing:** OIDC + version pinning + release environment ([#91](https://github.com/Flagsmith/flagsmith-rust-client/issues/91)) ([b67dbef](https://github.com/Flagsmith/flagsmith-rust-client/commit/b67dbef17fb09bebac6cb9ef7d9c430de001f310))
+
+
+### Dependency Updates
+
+* Update Rust crate url to v2.5.9 [SECURITY] ([#93](https://github.com/Flagsmith/flagsmith-rust-client/issues/93)) ([266bce0](https://github.com/Flagsmith/flagsmith-rust-client/commit/266bce08102f466dc9c4b4d715d2a397a3e79b33))
+
+
+### Other
+
+* remove release-please workflow ([#89](https://github.com/Flagsmith/flagsmith-rust-client/issues/89)) ([57e942b](https://github.com/Flagsmith/flagsmith-rust-client/commit/57e942be02f8c89e1f4717cbcbd24888f313b98f))
+* Use the shared Renovate preset ([#92](https://github.com/Flagsmith/flagsmith-rust-client/issues/92)) ([189f4f1](https://github.com/Flagsmith/flagsmith-rust-client/commit/189f4f1f2781c0eebbf9598f3e8f3298d860dd4e))
+
 ## [3.5.0](https://github.com/Flagsmith/flagsmith-rust-client/compare/v3.4.0...v3.5.0) (2026-11-23)
 
 

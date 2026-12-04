@@ -6,7 +6,7 @@ on:
             - '*'
 
 permissions:
-    contents: read  # Check out the repository; crates.io publishing uses CRATES_TOKEN
+    contents: read # For actions/checkout
 
 jobs:
     package:
@@ -14,8 +14,8 @@ jobs:
         name: Publish Cargo Package
         environment: crates-io
         permissions:
-            id-token: write
-            contents: read
+            id-token: write # For crates.io trusted publishing
+            contents: read # For actions/checkout
 
         steps:
             - name: Cloning repo

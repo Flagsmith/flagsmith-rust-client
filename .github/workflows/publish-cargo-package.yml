@@ -3,7 +3,7 @@ name: Publish Cargo Package
 on:
     push:
         tags:
-            - '*'
+            - 'v*'
 
 permissions:
     contents: read # For actions/checkout

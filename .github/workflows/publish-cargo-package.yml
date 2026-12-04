@@ -9,6 +9,7 @@ jobs:
     package:
         runs-on: ubuntu-latest
         name: Publish Cargo Package
+        environment: crates-io
         permissions:
             id-token: write
             contents: read

@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.5.2](https://github.com/Flagsmith/flagsmith-rust-client/compare/v3.5.1...v3.5.2) (2026-12-05)
+
+
+### CI
+
+* Update sdk-spec to v0.10.1 ([#97](https://github.com/Flagsmith/flagsmith-rust-client/issues/97)) ([3203f2a](https://github.com/Flagsmith/flagsmith-rust-client/commit/3203f2a73cf06831009bba6ca8f40b9c636f1e6a))
+
 ## [3.5.1](https://github.com/Flagsmith/flagsmith-rust-client/compare/v3.5.0...v3.5.1) (2026-12-04)
 
 

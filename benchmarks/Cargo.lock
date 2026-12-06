@@ -771,9 +771,10 @@ checksum = "0ce7134b9999ecaf8bcd65542e436736ef32ddca1b3e06094cb6ec5755203b80"
 
 [[package]]
 name = "flagsmith"
-version = "3.1.2"
+version = "3.5.1"
 dependencies = [
  "chrono",
+ "fastrand",
  "flagsmith-flag-engine",
  "flume",
  "log",
@@ -795,9 +796,9 @@ dependencies = [
 
 [[package]]
 name = "flagsmith-flag-engine"
-version = "0.7.0"
+version = "0.7.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "797ae724ea5432a0c5b46d10a5abfb04694397c1e5e9d0c9f54b58c089f5d194"
+checksum = "0b8a248e7cfcce1fef84e546859c6061bad7002b02141a749bbe021e37c3349a"
 dependencies = [
  "chrono",
  "indexmap",

@@ -1,5 +1,17 @@
 # Changelog
 
+## [3.5.2](https://github.com/Flagsmith/flagsmith-rust-client/compare/v3.5.1...v3.5.2) (2026-12-08)
+
+
+### CI
+
+* Update sdk-spec to v0.10.1 ([#97](https://github.com/Flagsmith/flagsmith-rust-client/issues/97)) ([3203f2a](https://github.com/Flagsmith/flagsmith-rust-client/commit/3203f2a73cf06831009bba6ca8f40b9c636f1e6a))
+
+
+### Dependency Updates
+
+* Update Rust crate serde_json to v1.0.157 [SECURITY] ([#99](https://github.com/Flagsmith/flagsmith-rust-client/issues/99)) ([30e194c](https://github.com/Flagsmith/flagsmith-rust-client/commit/30e194c4f4b62134a4f6975fc1afdfe45dce8514))
+
 ## [3.5.1](https://github.com/Flagsmith/flagsmith-rust-client/compare/v3.5.0...v3.5.1) (2026-12-04)
 
 

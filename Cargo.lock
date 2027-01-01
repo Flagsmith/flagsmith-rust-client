@@ -656,9 +656,9 @@ dependencies = [
 
 [[package]]
 name = "flagsmith-flag-engine"
-version = "0.7.2"
+version = "0.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1c8e89fa429dfcb81fdbdcc6dbbf3b788e23d87b047f17e782aae2ffca6ea1cd"
+checksum = "a915db949b1f5b0402e9d9cd24b0482d03582f62440a5bbaf7719cc45bc9438d"
 dependencies = [
  "chrono",
  "indexmap",
